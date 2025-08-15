@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <title>Spenda</title>
+  </head>
+  <body>
+    <main id="about">
+      <nav>
+        <div>
+          <h3>Spenda</h3>
+          <button class="menu">
+            <img src="./assets/menu.svg" alt="" />
+          </button>
+          <ul class="desktop-nav">
+            <li><a href="#about">About</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#reviews">Why Spenda?</a></li>
+            <li><a href="#faqs">FAQs</a></li>
+          </ul>
+          <a href="#" class="button"><span></span>Get started</a>
+        </div>
+        <ul class="mobile-nav">
+          <li><a href="#about">About</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#reviews">Why Spenda?</a></li>
+          <li><a href="#faqs">FAQs</a></li>
+          <a href="#" class="button"><span></span>Get started</a>
+        </ul>
+      </nav>
+      <header>
+        <div>
+          <h1 class="hero-text" data-aos="zoom-in" data-aos-duration="500">
+            Master Your Spending,
+            <span class="alternating-text">Track every penny</span>
+          </h1>
+          <p
+            class="hero-subtext"
+            data-aos="fade-up"
+            data-aos-delay="250"
+            data-aos-duration="500"
+          >
+            Take control of your finances with our intuitive expense tracker
+          </p>
+          <div
+            class="hero-image"
+            data-aos="fade-up"
+            data-aos-delay="500"
+            data-aos-duration="500"
+          >
+            <img src="./images/hero-image-2.png" alt="" />
+          </div>
+        </div>
+      </header>
+      <section class="features" id="features">
+        <div>
+          <h2>Features</h2>
+          <div data-aos="zoom-in" data-aos-duration="500">
+            <article class="feature-one">
+              <h3>Simple Expense Tracking</h3>
+              <small
+                >Our intuitive interface makes it easy to log your expenses on
+                the go, ensuring that you never miss a transaction</small
+              >
+              <span class="mockup">
+                <img src="./images/mockup-one.png" alt="" />
+              </span>
+            </article>
+            <article class="feature-two">
+              <h3>Insightful Reports</h3>
+              <small
+                >Gain valuable insights into your spending habits with our
+                reporting tools. Identify trends and track your progress towards
+                your financial goals.</small
+              >
+              <span class="mockup">
+                <img src="./images/mockup-two.png" alt="" />
+              </span>
+            </article>
+            <article class="feature-three">
+              <h3>WhatsApp Integration</h3>
+              <small
+                >Say goodbye to logging in just to track transactions. With our
+                WhatsApp integration, you can effortlessly log your expenses and
+                get account summary directly from your WhatsApp.</small
+              >
+              <span class="whatsapp-icon">
+                <img src="./assets/whatsapp.svg" alt="" />
+              </span>
+            </article>
+            <article class="feature-four">
+              <h3>Logging Alerts</h3>
+              <small
+                >Receive notifications whenever you miss logging your expenses
+                on any given day by adjusting the notification time according to
+                your preference.</small
+              >
+              <span class="mockup">
+                <img src="./images/mockup-three.png" alt="" />
+              </span>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="take-control">
+        <div data-aos="fade-up" data-aos-duration="500">
+          <div>
+            <h2>
+              Take control by <br />
+              tracking your spending!
+            </h2>
+            <p>
+              Using Spenda, tracking your spending becomes the first step to
+              organising your finances. By understanding where your money goes
+              and the cost of items, you can pinpoint exactly where your cash is
+              spent and identify areas to cut back.
+            </p>
+            <a href="#" class="button"><span></span>Get started</a>
+          </div>
+          <div>
+            <img src="./images/take-control.png" alt="" />
+          </div>
+        </div>
+      </section>
+      <section class="reviews-faq-wrapper">
+        <div class="reviews" id="reviews">
+          <div>
+            <h3>
+              We asked our customers how likely they were to recommend Spenda to
+              their network.
+            </h3>
+            <div data-aos="fade-up" data-aos-duration="500">
+              <div class="review-container-parent">
+                <div class="review-container">
+                  <span class="reviews-dollar-icon-one">
+                    <img src="./assets/dollars.svg" alt="" />
+                  </span>
+                  <span class="reviews-dollar-icon-two">
+                    <img src="./assets/dollars.svg" alt="" />
+                  </span>
+                  <div>
+                    <img
+                      class="customer-image"
+                      src="./images/customer-1.png"
+                      alt=""
+                    />
+                  </div>
+                  <div>
+                    <p class="review">
+                      “I used to spend a lot on gas, but with Spenda, I realised
+                      my fuel costs. Now, by walking more, I've cut my gas
+                      expenses by 20%”.
+                    </p>
+                    <div>
+                      <p class="author">Kolawale Adewale</p>
+                      <small class="job">Software developer</small>
+                    </div>
+                  </div>
+                </div>
+                <svg class="flt_svg" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <filter id="flt_tag">
+                      <feGaussianBlur
+                        in="SourceGraphic"
+                        stdDeviation="8"
+                        result="blur"
+                      />
+                      <feColorMatrix
+                        in="blur"
+                        mode="matrix"
+                        values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 19 -9"
+                        result="flt_tag"
+                      />
+                      <feComposite
+                        in="SourceGraphic"
+                        in2="flt_tag"
+                        operator="atop"
+                      />
+                    </filter>
+                  </defs>
+                </svg>
+              </div>
+              <span class="btn-container">
+                <button class="prev-btn">
+                  <img src="./assets/arrow-left.svg" alt="" />
+                </button>
+                <button class="next-btn">
+                  <img src="./assets/arrow-right.svg" alt="" />
+                </button>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="mid-text" data-aos="fade-up" data-aos-duration="500">
+          <h3>Master your spending, track every penny</h3>
+          <p>
+            Take control of your finances with our intuitive expense tracker
+          </p>
+        </div>
+        <div class="faqs" id="faqs">
+          <div data-aos="zoom-in" data-aos-duration="500">
+            <h2>
+              Frequently <br />
+              Asked <br />
+              Questions (FAQs)
+            </h2>
+            <div class="questions">
+              <article class="question">
+                <!-- question title -->
+                <div class="question-title">
+                  <p>1. Is Spenda free?</p>
+                  <button type="button" class="question-btn">
+                    <span class="plus-icon">
+                      <img src="./assets/chevron-down.svg" alt="" />
+                    </span>
+                    <span class="minus-icon">
+                      <img src="./assets//chevron-up.svg" alt="" />
+                    </span>
+                  </button>
+                </div>
+                <!-- question text -->
+                <div class="question-text">
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Est dolore illo dolores quia nemo doloribus quaerat, magni
+                    numquam repellat reprehenderit.
+                  </p>
+                </div>
+              </article>
+              <!-- end of single question -->
+              <!-- single question -->
+              <article class="question">
+                <!-- question title -->
+                <div class="question-title">
+                  <p>2. Can I delete my data on Spenda?</p>
+                  <button type="button" class="question-btn">
+                    <span class="plus-icon">
+                      <img src="./assets/chevron-down.svg" alt="" />
+                    </span>
+                    <span class="minus-icon">
+                      <img src="./assets//chevron-up.svg" alt="" />
+                    </span>
+                  </button>
+                </div>
+                <!-- question text -->
+                <div class="question-text">
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Est dolore illo dolores quia nemo doloribus quaerat, magni
+                    numquam repellat reprehenderit.
+                  </p>
+                </div>
+              </article>
+              <!-- end of single question -->
+              <!-- single question -->
+              <article class="question">
+                <!-- question title -->
+                <div class="question-title">
+                  <p>3. Can I unlink from Whatsapp?</p>
+                  <!-- button -->
+                  <button type="button" class="question-btn">
+                    <span class="plus-icon">
+                      <img src="./assets/chevron-down.svg" alt="" />
+                    </span>
+                    <span class="minus-icon">
+                      <img src="./assets//chevron-up.svg" alt="" />
+                    </span>
+                  </button>
+                </div>
+                <!-- question text -->
+                <div class="question-text">
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Est dolore illo dolores quia nemo doloribus quaerat, magni
+                    numquam repellat reprehenderit.
+                  </p>
+                </div>
+              </article>
+              <!-- end of single question -->
+              <!-- single question -->
+              <article class="question">
+                <!-- question title -->
+                <div class="question-title">
+                  <p>4. Can I manage notifications?</p>
+                  <!-- button -->
+                  <button type="button" class="question-btn">
+                    <span class="plus-icon">
+                      <img src="./assets/chevron-down.svg" alt="" />
+                    </span>
+                    <span class="minus-icon">
+                      <img src="./assets//chevron-up.svg" alt="" />
+                    </span>
+                  </button>
+                </div>
+                <!-- question text -->
+                <div class="question-text">
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Est dolore illo dolores quia nemo doloribus quaerat, magni
+                    numquam repellat reprehenderit.
+                  </p>
+                </div>
+              </article>
+              <!-- end of single question -->
+            </div>
+          </div>
+        </div>
+      </section>
+      <footer>
+        <div>
+          <span class="footer-dollar-icon-one">
+            <img src="./assets/dollars.svg" alt="" />
+          </span>
+          <span class="footer-dollar-icon-two">
+            <img src="./assets/dollars.svg" alt="" />
+          </span>
+          <h2>
+            Get started on Spenda and <br />
+            track your finances
+          </h2>
+          <div>
+            <p>Spenda</p>
+            <p>
+              Master your spending, track <br />
+              every penny!
+            </p>
+          </div>
+          <div>
+            <ul>
+              <li><a href="#">Contact Us</a></li>
+              <li><a href="#">Help</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+            <ul>
+              <li>
+                <a href="#"><img src="./assets/twitter.svg" alt="" /></a>
+              </li>
+              <li>
+                <a href="#"><img src="./assets/linkedin.svg" alt="" /></a>
+              </li>
+              <li>
+                <a href="#"><img src="./assets/instagram.svg" alt="" /></a>
+              </li>
+              <li>
+                <a href="#"><img src="./assets/facebook.svg" alt="" /></a>
+              </li>
+            </ul>
+          </div>
+          <div class="divider"></div>
+          <small>Spenda &#169; 2024. All right reserved.</small>
+        </div>
+      </footer>
+    </main>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,61 @@
+name: Deploy React TypeScript Application
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v3
+
+    - name: Install dependencies
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y sshpass nodejs npm
+
+    - name: Create .ssh directory
+      run: mkdir -p ~/.ssh
+
+    - name: Add server to known_hosts
+      run: |
+        echo "${{ secrets.SSH_HOST }} ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDWGPhce+tZEx3doICzIgQaWaiQDESIMtu+4qg4xRvlm9jWTIKmUNm18tTkFsZ7yi0mT8Bq0KvtgMCOVZCp9g4aUwlnm5SkmmXRgIXZ6ES8cJXohUZzKAowzJzQVNeNKrVFGNhyv2d55+9ZE00g53Yb3tpCRPcoYdjl6yCVz83bw7NRrYV9+vNpasojCL0B9N1JPzlm1k4CtJF0aaoyfwUDHdzZz91eLLgDTA6vRdLvkwno1NUEngyqn+9PXhYQD/XwKpqkfCvyfeq0Q5Em8PumiNObATQklyanyKRjhTopBWK9a5Yr8Uv3XQjKbpKn+5gwhF/wKUDPSmZuthCTCX2rB/zOL31ECqJXe/WHvtmyQFE/0MXiyL/jv2arUYfAV5kLVly04inFVwec90Qp4rHCURXwNgYIYn9f3Lv7Xm52q2ZAe+dX7DIgVMoUoANvqyYJk15Ghyg/IP15rQq1JiXv15oq0hic00S4wAIGg1ieved0Dc9NeLa/7BypoIOS7uc=" >> ~/.ssh/known_hosts
+        echo "${{ secrets.SSH_HOST }} ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBArIFZnx6Kb0GbBDqCmWFoPkxgoCHt57bbgk4SBEyANpuqUeLHEtvY4CaQYJ4Gh7xsRTGRIlYQS3US6ZG9BuMy0=" >> ~/.ssh/known_hosts
+        echo "${{ secrets.SSH_HOST }} ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIF1E11FctV6p7ZCsYk91+ICCAUq2F4LTb/YqfIfJV0o8" >> ~/.ssh/known_hosts
+
+    - name: Build application
+      run: |
+        npm install
+        npm run build
+    
+    - name: Copy files to server
+      env:
+        SSH_PASSWORD: ${{ secrets.SSH_PASSWORD }}
+        SSH_USERNAME: ${{ secrets.SSH_USERNAME }}
+        SSH_HOST: ${{ secrets.SSH_HOST }}
+      run: |
+        sshpass -p "${SSH_PASSWORD}" rsync -avz --exclude='.git' --exclude='.github' --exclude='node_modules' ./ ${SSH_USERNAME}@${SSH_HOST}:/var/www/PropertyAppFrontEnd
+
+   
+
+    - name: Restart nginx
+      env:
+        SSH_PASSWORD: ${{ secrets.SSH_PASSWORD }}
+        SSH_USERNAME: ${{ secrets.SSH_USERNAME }}
+        SSH_HOST: ${{ secrets.SSH_HOST }}
+      run: |
+        sshpass -p "${SSH_PASSWORD}" ssh -o StrictHostKeyChecking=no ${SSH_USERNAME}@${SSH_HOST} "
+          sudo systemctl restart nginx
+        "
+
+    - name: Run deployment script on server
+      run: |
+        sshpass -p "${{ secrets.SSH_PASSWORD }}" ssh ${{ secrets.SSH_USERNAME }}@${{ secrets.SSH_HOST }} << EOF
+          cd /var/www/PropertyAppFrontEnd 
+          npm run preview
+          
+        EOF

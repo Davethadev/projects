@@ -1,0 +1,65 @@
+const { hairlineWidth } = require("nativewind/theme");
+
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  darkMode: "class",
+  content: ["./app/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}"],
+  presets: [require("nativewind/preset")],
+  theme: {
+    extend: {
+      colors: {
+        border: "hsl(var(--border))",
+        input: "hsl(var(--input))",
+        ring: "hsl(var(--ring))",
+        background: "hsl(var(--background))",
+        foreground: "hsl(var(--foreground))",
+        primary: {
+          DEFAULT: "hsl(var(--primary))",
+          foreground: "hsl(var(--primary-foreground))",
+        },
+        secondary: {
+          DEFAULT: "hsl(var(--secondary))",
+          foreground: "hsl(var(--secondary-foreground))",
+        },
+        destructive: {
+          DEFAULT: "hsl(var(--destructive))",
+          foreground: "hsl(var(--destructive-foreground))",
+        },
+        muted: {
+          DEFAULT: "hsl(var(--muted))",
+          foreground: "hsl(var(--muted-foreground))",
+        },
+        accent: {
+          DEFAULT: "hsl(var(--accent))",
+          foreground: "hsl(var(--accent-foreground))",
+        },
+        popover: {
+          DEFAULT: "hsl(var(--popover))",
+          foreground: "hsl(var(--popover-foreground))",
+        },
+        card: {
+          DEFAULT: "hsl(var(--card))",
+          foreground: "hsl(var(--card-foreground))",
+        },
+        primary_color: "#2D7F48",
+        primary_color_5: "#EAF2ED",
+        light_grey: "#C3C3C3",
+      },
+      fontFamily: {
+        interthin: ["Inter-Thin", "sans-serif"],
+        interextralight: ["Inter-ExtraLight", "sans-serif"],
+        interlight: ["Inter-Light", "sans-serif"],
+        interregular: ["Inter-Regular", "sans-serif"],
+        intermedium: ["Inter-Medium", "sans-serif"],
+        intersemibold: ["Inter-SemiBold", "sans-serif"],
+        interbold: ["Inter-Bold", "sans-serif"],
+        interextrabold: ["Inter-ExtraBold", "sans-serif"],
+        interblack: ["Inter-Black", "sans-serif"],
+      },
+      borderWidth: {
+        hairline: hairlineWidth(),
+      },
+    },
+  },
+  plugins: [],
+};

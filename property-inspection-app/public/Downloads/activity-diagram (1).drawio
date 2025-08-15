@@ -1,0 +1,63 @@
+<mxfile host="app.diagrams.net" modified="2024-04-19T16:54:34.934Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36" etag="fpHZAHpMJQP-ixwJ8dR3" version="24.2.3" type="device">
+  <diagram name="Page-1" id="BEqeS1glVHA7dy6RZAIp">
+    <mxGraphModel dx="1214" dy="633" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ztll7Lin3AclqzzA_6fx-26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="ztll7Lin3AclqzzA_6fx-5" target="ztll7Lin3AclqzzA_6fx-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ztll7Lin3AclqzzA_6fx-5" value="START" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="372.5" y="40" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ztll7Lin3AclqzzA_6fx-28" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="ztll7Lin3AclqzzA_6fx-7" target="ztll7Lin3AclqzzA_6fx-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ztll7Lin3AclqzzA_6fx-7" value="LOAD LECTURERS FROM THE DATABASE" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="332.5" y="150" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ztll7Lin3AclqzzA_6fx-22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="ztll7Lin3AclqzzA_6fx-9" target="ztll7Lin3AclqzzA_6fx-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ztll7Lin3AclqzzA_6fx-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="ztll7Lin3AclqzzA_6fx-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="710" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ztll7Lin3AclqzzA_6fx-9" value="LECTURER ALREADY IN THE DATABASE?" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="360.25" y="340" width="125" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="ztll7Lin3AclqzzA_6fx-11" value="IF TRUE" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="485.25" y="380" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ztll7Lin3AclqzzA_6fx-34" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="ztll7Lin3AclqzzA_6fx-12" target="ztll7Lin3AclqzzA_6fx-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ztll7Lin3AclqzzA_6fx-12" value="&amp;nbsp; &amp;nbsp; LECTURER ALREADY EXISTS" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;" vertex="1" parent="1">
+          <mxGeometry x="620" y="520" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ztll7Lin3AclqzzA_6fx-15" value="ADD LECTURER TO THE DATABASE" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="335" y="525" width="175" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ztll7Lin3AclqzzA_6fx-16" value="IF FALSE" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="430" y="480" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ztll7Lin3AclqzzA_6fx-19" value="STOP" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="372.5" y="620" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ztll7Lin3AclqzzA_6fx-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="ztll7Lin3AclqzzA_6fx-15" target="ztll7Lin3AclqzzA_6fx-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ztll7Lin3AclqzzA_6fx-29" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="ztll7Lin3AclqzzA_6fx-27" target="ztll7Lin3AclqzzA_6fx-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ztll7Lin3AclqzzA_6fx-27" value="DISPLAY ADD NEW LECTURER FORM" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;" vertex="1" parent="1">
+          <mxGeometry x="335.5" y="240" width="174.5" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ztll7Lin3AclqzzA_6fx-33" value="STOP" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="655" y="620" width="100" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,63 @@
+<mxfile host="app.diagrams.net" modified="2024-04-19T16:55:15.418Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36" etag="YcCip-OHknx76TSJbk_1" version="24.2.3" type="device">
+  <diagram name="Page-1" id="szodHm4Lq4Hj-LHhh8iu">
+    <mxGraphModel dx="1214" dy="633" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Ke9BRT3t6t4vKdTcHQ_X-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Ke9BRT3t6t4vKdTcHQ_X-2" target="Ke9BRT3t6t4vKdTcHQ_X-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ke9BRT3t6t4vKdTcHQ_X-2" value="START" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="372.5" y="40" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Ke9BRT3t6t4vKdTcHQ_X-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Ke9BRT3t6t4vKdTcHQ_X-4" target="Ke9BRT3t6t4vKdTcHQ_X-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ke9BRT3t6t4vKdTcHQ_X-4" value="LOAD COURSES FROM THE DATABASE" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="332.5" y="150" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Ke9BRT3t6t4vKdTcHQ_X-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Ke9BRT3t6t4vKdTcHQ_X-7" target="Ke9BRT3t6t4vKdTcHQ_X-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ke9BRT3t6t4vKdTcHQ_X-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Ke9BRT3t6t4vKdTcHQ_X-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="710" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ke9BRT3t6t4vKdTcHQ_X-7" value="COURSE&lt;div&gt;ALREADY IN THE DATABASE?&lt;/div&gt;" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="360.25" y="340" width="125" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="Ke9BRT3t6t4vKdTcHQ_X-8" value="IF TRUE" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="485.25" y="380" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Ke9BRT3t6t4vKdTcHQ_X-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Ke9BRT3t6t4vKdTcHQ_X-10" target="Ke9BRT3t6t4vKdTcHQ_X-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ke9BRT3t6t4vKdTcHQ_X-10" value="&amp;nbsp; &amp;nbsp; COURSE ALREADY EXISTS" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;" vertex="1" parent="1">
+          <mxGeometry x="620" y="520" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Ke9BRT3t6t4vKdTcHQ_X-11" value="ADD COURSE TO THE DATABASE" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="335" y="525" width="175" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Ke9BRT3t6t4vKdTcHQ_X-12" value="IF FALSE" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="430" y="480" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Ke9BRT3t6t4vKdTcHQ_X-13" value="STOP" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="372.5" y="620" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Ke9BRT3t6t4vKdTcHQ_X-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Ke9BRT3t6t4vKdTcHQ_X-11" target="Ke9BRT3t6t4vKdTcHQ_X-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ke9BRT3t6t4vKdTcHQ_X-15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Ke9BRT3t6t4vKdTcHQ_X-16" target="Ke9BRT3t6t4vKdTcHQ_X-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ke9BRT3t6t4vKdTcHQ_X-16" value="DISPLAY ADD NEW&amp;nbsp;&lt;div&gt;COURSE FORM&lt;/div&gt;" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;" vertex="1" parent="1">
+          <mxGeometry x="335.5" y="240" width="174.5" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Ke9BRT3t6t4vKdTcHQ_X-17" value="STOP" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="655" y="620" width="100" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
